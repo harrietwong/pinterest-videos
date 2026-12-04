@@ -1,0 +1,45 @@
+本机没有 D:\代码\shopify\ 和 tokens.json。下面是回到那台 Windows 机器后要跑的命令。
+不要对 @vibepinvibepin 发帖或改已发布 Pin。不要把 mp4 提交进 git。
+
+视频在云主机产物目录（不在 git 里）：
+  /opt/cursor/artifacts/furniture-ig/videos/<shortcode>.mp4
+清单（短码、sha256、源链接）见 file-manifest.tsv。
+排期字段见 schedule.json。每条 destinationUrl 都是空字符串。
+
+1) 按 file-manifest.tsv 把三个账号的源文件分成三个文件夹，互不重叠：
+  D:\grokbot同步\_src_cheerishh_furniture\
+  D:\grokbot同步\_src_h8rrietstudio8_furniture\
+  D:\grokbot同步\_src_sorahaus_furniture\
+
+2) 每个文件夹单独跑一次 video-deduplicator-pro，种子不能共用。
+  脚本：D:\代码\shopify\.agents\skills\video-deduplicator-pro\scripts\deduplicate_script.py
+  参数（按交接要求，不要改）：--preset zero-dupe --mirror never --audio-mode keep
+
+  cd /d D:\grokbot同步\_src_cheerishh_furniture
+  python "D:\代码\shopify\.agents\skills\video-deduplicator-pro\scripts\deduplicate_script.py" --preset zero-dupe --mirror never --audio-mode keep --seed 202612041
+  输出目录：D:\grokbot同步\cheerishh_furniture_pool\
+
+  cd /d D:\grokbot同步\_src_h8rrietstudio8_furniture
+  python "D:\代码\shopify\.agents\skills\video-deduplicator-pro\scripts\deduplicate_script.py" --preset zero-dupe --mirror never --audio-mode keep --seed 202612042
+  输出目录：D:\grokbot同步\h8rrietstudio8_furniture_pool\
+
+  cd /d D:\grokbot同步\_src_sorahaus_furniture
+  python "D:\代码\shopify\.agents\skills\video-deduplicator-pro\scripts\deduplicate_script.py" --preset zero-dupe --mirror never --audio-mode keep --seed 202612043
+  输出目录：D:\grokbot同步\sorahaus_furniture_pool\
+
+  如果该脚本用的是位置参数而不是当前目录，把输入指到上面的 _src 文件夹，把输出指到对应 pool。
+  三个 pool 的文件和 dedupe 哈希都不能交叉。
+
+3) Board（家具板，不要发进圣诞或玩具板）。tokens.json 键名：
+  @cheerishh           key cheerishh         Board: Space-Saving & Japandi Furniture
+  @h8rrietstudio8      key h8rrietstudio8    Board: Modern Small Apartment Furniture
+  @sorahaus            key h8rrietstudio     Board: Small-Space Living Furniture
+  不存在就用现有 pinterest-direct 工具建板。不要把 cheerish.co 挂到后两个账号。
+
+4) 发布只走 D:\代码\shopify\pinterest-direct\publisher.mjs 和 schedule.json
+  （PinterestDirectAutoRunner，POST /v5/pins 那套）。
+  把本目录 schedule.json 拷到发布器读取的 schedule.json。
+  媒体路径改成第 2 步 dedupe 之后的实际文件（plannedMediaFile 是按短码预占的名字，去重脚本若改名，用 file-manifest.tsv 的 sha256 对上源文件）。
+  字段：title, description, tags, boardName, destinationUrl="", publishAt（已含 +08:00）。
+  每天 30 条，从 2026-12-04 起，三账号错开 7 分钟。
+  没有 tokens 就不要猜 OAuth。不要打 Pinterest 网站，也不要打 @vibepinvibepin。
