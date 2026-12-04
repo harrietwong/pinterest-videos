@@ -142,7 +142,30 @@
         }
       ],
       "metricsNote": "play_count not returned by logged-out extractor; left blank. like_count and comment_count from the public media payload.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DfMJN3HCOPt/",
@@ -200,7 +223,30 @@
         }
       ],
       "metricsNote": "play_count not returned by logged-out extractor; left blank. like_count and comment_count from the public media payload.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DM5gdynswkH/",
@@ -258,7 +304,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DPbwSMBkQVQ/",
@@ -316,7 +385,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DT8EIcsjm4w/",
@@ -374,7 +466,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DRzsJHiEdR7/",
@@ -424,7 +539,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DQ9h7I6kQJf/",
@@ -481,7 +619,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。",
+      "matchGroup": "shelf",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DPG18XmEVNz/",
@@ -538,7 +699,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是可升降或带抽屉的茶几。两个店都没有茶几。",
+      "matchGroup": "coffee",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是可升降或带抽屉的茶几。两个店都没有茶几。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是可升降或带抽屉的茶几。两个店都没有茶几。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DRvU3XujzC9/",
@@ -595,7 +779,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。",
+      "matchGroup": "shelf",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DXpP0rUEbYe/",
@@ -652,7 +859,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。",
+      "matchGroup": "shelf",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DQW7mRNkU7e/",
@@ -709,7 +939,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。",
+      "matchGroup": "shelf",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DP4Hc90kesr/",
@@ -766,7 +1019,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DPFGLjYDxVC/",
@@ -823,7 +1099,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DgAj-ApxW-i/",
@@ -880,7 +1179,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DXzQiFmx_ON/",
@@ -937,7 +1259,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DNEOfe8yfMr/",
@@ -994,7 +1339,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DVoBehGkRI7/",
@@ -1051,7 +1419,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是放在白色滚轮柜上的棕色餐桌。不是 sorahaus.com 那几款折叠实木餐桌。",
+      "matchGroup": "dining_cart",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是放在白色滚轮柜上的棕色餐桌。不是 sorahaus.com 那几款折叠实木餐桌。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是放在白色滚轮柜上的棕色餐桌。不是 sorahaus.com 那几款折叠实木餐桌。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DSDvAatD20N/",
@@ -1108,7 +1499,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是带隐藏收纳的化妆桌。两个店都没有梳妆台。",
+      "matchGroup": "vanity",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带隐藏收纳的化妆桌。两个店都没有梳妆台。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带隐藏收纳的化妆桌。两个店都没有梳妆台。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DQ11fUkEX_h/",
@@ -1165,7 +1579,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DceK8M9RWXk/",
@@ -1222,7 +1659,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DZNQd73RwgF/",
@@ -1279,7 +1739,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DQAcIZ1jwdw/",
@@ -1336,7 +1819,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DRpZsfJEd9k/",
@@ -1393,7 +1899,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。",
+      "matchGroup": "shelf",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DOLx7-9kfJC/",
@@ -1450,7 +1979,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DPcFouKET-G/",
@@ -1507,7 +2059,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DYj_PZQxyN2/",
@@ -1564,7 +2139,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DMfvWdusnEW/",
@@ -1621,7 +2219,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DbqcMRoRpPh/",
@@ -1678,7 +2299,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DfdNRGaRDTS/",
@@ -1735,7 +2379,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DRSxIVpEo-n/",
@@ -1792,7 +2459,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。",
+      "matchGroup": "shelf",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DW_kBI5EWyM/",
@@ -1833,7 +2523,30 @@
       "linkAskSampleCount": 0,
       "linkAskEvidence": [],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DUq6BbUD0De/",
@@ -1874,7 +2587,30 @@
       "linkAskSampleCount": 0,
       "linkAskEvidence": [],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DURUOwXD5RC/",
@@ -1915,7 +2651,30 @@
       "linkAskSampleCount": 0,
       "linkAskEvidence": [],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DY5OSDZxNvM/",
@@ -1973,7 +2732,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DMvwATVykeS/",
@@ -2027,7 +2809,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DfQPb9IxkZE/",
@@ -2085,7 +2890,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DQPomSSj7o6/",
@@ -2142,7 +2970,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。",
+      "matchGroup": "shelf",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DbeDZYPRLI7/",
@@ -2199,7 +3050,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DYXGBqGxLSq/",
@@ -2256,7 +3130,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DaykGfhRMFH/",
@@ -2313,7 +3210,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是可升降或带抽屉的茶几。两个店都没有茶几。",
+      "matchGroup": "coffee",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是可升降或带抽屉的茶几。两个店都没有茶几。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是可升降或带抽屉的茶几。两个店都没有茶几。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DVJdGLAEbWW/",
@@ -2370,7 +3290,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DQHhaCSDb7e/",
@@ -2427,7 +3370,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DdHaK3iR15v/",
@@ -2484,7 +3450,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DOWRUPjEW_m/",
@@ -2541,7 +3530,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是圆桌局部。对不上店铺里的折叠餐桌或餐边柜。",
+      "matchGroup": "round_table",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是圆桌局部。对不上店铺里的折叠餐桌或餐边柜。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是圆桌局部。对不上店铺里的折叠餐桌或餐边柜。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DO8vGFBEZna/",
@@ -2598,7 +3610,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DPtvQHiEXZh/",
@@ -2655,7 +3690,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DgQRX1px_qv/",
@@ -2712,7 +3770,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/Ddg4m4cx93D/",
@@ -2769,7 +3850,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/Da06mD1RZGO/",
@@ -2826,7 +3930,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DYPUWxHRhs-/",
@@ -2883,7 +4010,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DKPiN5fRNTJ/",
@@ -2940,7 +4090,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是可升降或带抽屉的茶几。两个店都没有茶几。",
+      "matchGroup": "coffee",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是可升降或带抽屉的茶几。两个店都没有茶几。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是可升降或带抽屉的茶几。两个店都没有茶几。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DdT3rI8RjWT/",
@@ -2997,7 +4170,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/Dba0ioixGmK/",
@@ -3054,7 +4250,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DeJ8Wrlx0_W/",
@@ -3111,7 +4330,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DQJyuAAER2H/",
@@ -3168,7 +4410,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DX9lljTRwhC/",
@@ -3225,7 +4490,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DHRJjVmJb0m/",
@@ -3282,7 +4570,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/Da-gdDsRVp2/",
@@ -3339,7 +4650,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DPwfRxLEf7w/",
@@ -3396,7 +4730,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DU3Sd27EXWc/",
@@ -3453,7 +4810,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DGyIDUev3ep/",
@@ -3499,7 +4879,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DPZP5IBEeNm/",
@@ -3549,7 +4952,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DSkcns-ESfv/",
@@ -3590,7 +5016,30 @@
       "linkAskSampleCount": 0,
       "linkAskEvidence": [],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。",
+      "matchGroup": "door",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "两店都没有推拉门、吊轨玻璃门、入户门、隐形门板或伸缩纱网。cheerish.co 仅有 Melted Ice Cream Door Stopper（门挡），外观和功能都不是这扇门。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DgNgVlfxP5C/",
@@ -3647,7 +5096,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DItxZvjxl-U/",
@@ -3704,7 +5176,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是免打孔电动窗帘。两个店的目录里没有窗帘。",
+      "matchGroup": "curtain",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是免打孔电动窗帘。两个店的目录里没有窗帘。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是免打孔电动窗帘。两个店的目录里没有窗帘。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DULcxxnEXQV/",
@@ -3761,7 +5256,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是绿色布艺沙发表面。cheerish.co 的 Paw Print Patchwork Quilted Sofa Cover 是爪印拼布沙发套，不是这块绿布。",
+      "matchGroup": "cover",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是绿色布艺沙发表面。cheerish.co 的 Paw Print Patchwork Quilted Sofa Cover 是爪印拼布沙发套，不是这块绿布。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是绿色布艺沙发表面。cheerish.co 的 Paw Print Patchwork Quilted Sofa Cover 是爪印拼布沙发套，不是这块绿布。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DFvKIBRRb7z/",
@@ -3818,7 +5336,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DbTOK3ZRwnP/",
@@ -3875,7 +5416,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DNbN_7FvcWn/",
@@ -3932,7 +5496,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DFYCcFlPNXn/",
@@ -3989,7 +5576,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是木条圆凳。两个店都没有这只凳。",
+      "matchGroup": "stool",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是木条圆凳。两个店都没有这只凳。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是木条圆凳。两个店都没有这只凳。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DVG7aqKEQzs/",
@@ -4046,7 +5656,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DVYxg2TkWFl/",
@@ -4103,7 +5736,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DR75vryj1Am/",
@@ -4160,7 +5816,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。",
+      "matchGroup": "shelf",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是带灯的转角或墙面展示架。cheerish.co 的 Fold-Flat Wall Storage Rack 是灰色厨房折叠餐盘架；sorahaus.com 没有置物架。造型和用途都不同。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DfPxR6xx7TG/",
@@ -4218,7 +5897,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DehTUW8RHn-/",
@@ -4275,7 +5977,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DNYYYrzR_TL/",
@@ -4332,7 +6057,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是低平台布艺沙发，旁边有滚轮边几。sorahaus.com 的沙发床是浅橡木框架、散靠垫、抽拉床板，不是这组带滚轮边几的模块沙发。",
+      "matchGroup": "wood_modular",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是低平台布艺沙发，旁边有滚轮边几。sorahaus.com 的沙发床是浅橡木框架、散靠垫、抽拉床板，不是这组带滚轮边几的模块沙发。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是低平台布艺沙发，旁边有滚轮边几。sorahaus.com 的沙发床是浅橡木框架、散靠垫、抽拉床板，不是这组带滚轮边几的模块沙发。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DD9tK1exve4/",
@@ -4389,7 +6137,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DFIjpYSPjsk/",
@@ -4446,7 +6217,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DIRadXmRF_v/",
@@ -4503,7 +6297,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是低平台布艺沙发，旁边有滚轮边几。sorahaus.com 的沙发床是浅橡木框架、散靠垫、抽拉床板，不是这组带滚轮边几的模块沙发。",
+      "matchGroup": "wood_modular",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是低平台布艺沙发，旁边有滚轮边几。sorahaus.com 的沙发床是浅橡木框架、散靠垫、抽拉床板，不是这组带滚轮边几的模块沙发。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是低平台布艺沙发，旁边有滚轮边几。sorahaus.com 的沙发床是浅橡木框架、散靠垫、抽拉床板，不是这组带滚轮边几的模块沙发。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DYp0233xKoQ/",
@@ -4560,7 +6377,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是白色细长延伸餐桌，下面收圆凳，柜门是竖条玻璃。sorahaus.com 的折叠餐桌是白色竖纹玻璃餐边柜配普通椅子、橡木翻板配藤椅，或墙上笑脸折叠桌。功能相近，座位和柜体轮廓不一样，不算同一件。",
+      "matchGroup": "dining_bar",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是白色细长延伸餐桌，下面收圆凳，柜门是竖条玻璃。sorahaus.com 的折叠餐桌是白色竖纹玻璃餐边柜配普通椅子、橡木翻板配藤椅，或墙上笑脸折叠桌。功能相近，座位和柜体轮廓不一样，不算同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是白色细长延伸餐桌，下面收圆凳，柜门是竖条玻璃。sorahaus.com 的折叠餐桌是白色竖纹玻璃餐边柜配普通椅子、橡木翻板配藤椅，或墙上笑脸折叠桌。功能相近，座位和柜体轮廓不一样，不算同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DDP000vJVba/",
@@ -4617,7 +6457,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DMngYO6MFig/",
@@ -4674,7 +6537,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是低平台布艺沙发，旁边有滚轮边几。sorahaus.com 的沙发床是浅橡木框架、散靠垫、抽拉床板，不是这组带滚轮边几的模块沙发。",
+      "matchGroup": "wood_modular",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是低平台布艺沙发，旁边有滚轮边几。sorahaus.com 的沙发床是浅橡木框架、散靠垫、抽拉床板，不是这组带滚轮边几的模块沙发。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是低平台布艺沙发，旁边有滚轮边几。sorahaus.com 的沙发床是浅橡木框架、散靠垫、抽拉床板，不是这组带滚轮边几的模块沙发。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DEk-x3wxMP1/",
@@ -4731,7 +6617,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DO1paQ8DyDV/",
@@ -4788,7 +6697,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是低平台布艺沙发，旁边有滚轮边几。sorahaus.com 的沙发床是浅橡木框架、散靠垫、抽拉床板，不是这组带滚轮边几的模块沙发。",
+      "matchGroup": "wood_modular",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是低平台布艺沙发，旁边有滚轮边几。sorahaus.com 的沙发床是浅橡木框架、散靠垫、抽拉床板，不是这组带滚轮边几的模块沙发。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是低平台布艺沙发，旁边有滚轮边几。sorahaus.com 的沙发床是浅橡木框架、散靠垫、抽拉床板，不是这组带滚轮边几的模块沙发。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/Db3T3otRgXB/",
@@ -4845,7 +6777,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DEfwrwNvkiH/",
@@ -4902,7 +6857,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DLxi4-IRJAZ/",
@@ -4959,7 +6937,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DSVr-mED97h/",
@@ -5016,7 +7017,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DNyMkF0YshZ/",
@@ -5073,7 +7097,30 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     },
     {
       "sourceIgUrl": "https://www.instagram.com/reel/DN1Weby3ukB/",
@@ -5130,7 +7177,54 @@
         }
       ],
       "metricsNote": "play_count, like_count, comment_count from logged-out Instagram reels-tab GraphQL. Comment text is the first public page only (~20), not the full thread.",
-      "dedupeRan": false
+      "dedupeRan": false,
+      "matchStatus": "no_match",
+      "matchedStore": "",
+      "matchedProductTitle": "",
+      "matchedStoreUrl": "",
+      "matchedPrice": "",
+      "matchReason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。",
+      "matchGroup": "upholstered",
+      "cheerishMatch": {
+        "matchStatus": "no_match",
+        "shop": "cheerish.co",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      },
+      "sorahausMatch": {
+        "matchStatus": "no_match",
+        "shop": "sorahaus.com",
+        "productTitle": "",
+        "url": "",
+        "price": "",
+        "reason": "画面是布艺电动或折叠沙发床、躺椅。cheerish.co 的 Ultimate Comfort Integrated Sofa Smart Bed 是灰色皮艺大床加侧面按摩椅；sorahaus.com 是浅橡木抽拉沙发床。机构和外观都不是同一件。"
+      }
     }
-  ]
+  ],
+  "storeMatch": {
+    "checkedAt": "2026-12-04T09:51:27.291082+08:00",
+    "cheerishCatalog": {
+      "productsJsonCount": 205,
+      "sitemapProductCount": 205,
+      "collections": [
+        "frontpage",
+        "christmas-movie-night"
+      ],
+      "note": "products.json?limit=250 一页 205 条，与 sitemap_products_1.xml 的 205 个 /products/ 句柄一致。没有第二页。集合只有首页和 Christmas Movie Night。"
+    },
+    "sorahausCatalog": {
+      "productsJsonCount": 14,
+      "sitemapProductCount": 14,
+      "collections": [
+        "frontpage"
+      ],
+      "note": "products.json 14 条，与 sitemap 14 个商品句柄一致。没有第二页。"
+    },
+    "matchedCheerish": 0,
+    "matchedSorahaus": 0,
+    "unmatched": 90,
+    "destinationUrlChanged": 0
+  }
 }
